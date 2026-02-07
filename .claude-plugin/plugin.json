@@ -1,0 +1,12 @@
+{
+  "name": "ts-lsp",
+  "version": "1.0.0",
+  "description": "TypeScript LSP with full-workspace findReferences. Drop-in replacement for the official typescript-lsp plugin — auto-discovers all tsconfig.json projects at startup so findReferences and incomingCalls search the entire workspace.",
+  "author": {
+    "name": "Dai"
+  },
+  "repository": "https://github.com/daig/ts-lsp",
+  "license": "MIT",
+  "keywords": ["typescript", "lsp", "monorepo", "findReferences"],
+  "lspServers": "./.lsp.json"
+}
